@@ -15,17 +15,21 @@
     --color-accent: #a89968;
 }
 
+/* Diseño fijo - sin responsive */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: var(--color-cream);
     color: var(--color-text);
     line-height: 1.6;
+    overflow-x: auto; /* Permite scroll horizontal */
+    min-width: 1200px; /* Ancho mínimo para scroll */
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+    min-width: 1200px; /* Ancho fijo para permitir scroll horizontal */
 }
 
 /* Header/Navegación */
@@ -51,8 +55,8 @@ body {
 }
 
 .logo {
-    width: 80px;
-    height: 80px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -356,56 +360,4 @@ body {
     color: rgba(255, 255, 255, 0.6);
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-    .hero {
-        grid-template-columns: 1fr;
-        padding: 50px 0;
-    }
-
-    .hero-content h2 {
-        font-size: 32px;
-    }
-
-    .servicios-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .productos-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .nav ul {
-        gap: 20px;
-        font-size: 12px;
-    }
-
-    .footer-content {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 480px) {
-    .logo-section {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .header .container {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .nav ul {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .productos-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-content h2 {
-        font-size: 24px;
-    }
-}
+/* Diseño fijo - sin responsive design */
