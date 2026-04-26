@@ -15,21 +15,203 @@
     --color-accent: #a89968;
 }
 
-/* Diseño fijo - sin responsive */
+/* Diseño responsivo */
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .brand-text h1 {
+        font-size: 20px;
+    }
+
+    .nav ul {
+        gap: 30px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 60px 0;
+    }
+
+    .hero-content h2 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .placeholder-image {
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+
+    .servicios-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .servicio-card {
+        padding: 30px;
+    }
+
+    .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* Móviles (max 767px) */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .logo-section {
+        gap: 15px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .brand-text h1 {
+        font-size: 18px;
+    }
+
+    .brand-text .tagline {
+        font-size: 10px;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 40px 0;
+        gap: 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .placeholder-image {
+        height: 250px;
+    }
+
+    .cta-button, .cta-button-secondary {
+        padding: 12px 30px;
+        font-size: 12px;
+    }
+
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .servicios {
+        padding: 60px 0;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .servicio-card {
+        padding: 25px;
+    }
+
+    .servicio-image {
+        height: 200px;
+        margin-bottom: 20px;
+    }
+
+    .productos {
+        padding: 60px 0;
+    }
+
+    .productos-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .producto-image {
+        height: 220px;
+    }
+
+    .cta-section {
+        padding: 50px 0;
+    }
+
+    .cta-section h2 {
+        font-size: 28px;
+    }
+
+    .cta-section p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    .footer {
+        padding: 40px 0 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 30px;
+    }
+
+    .footer-section h4 {
+        font-size: 14px;
+    }
+}
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: var(--color-cream);
     color: var(--color-text);
     line-height: 1.6;
-    overflow-x: auto; /* Permite scroll horizontal */
-    min-width: 1200px; /* Ancho mínimo para scroll */
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
-    min-width: 1200px; /* Ancho fijo para permitir scroll horizontal */
 }
 
 /* Header/Navegación */
